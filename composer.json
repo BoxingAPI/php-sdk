@@ -1,0 +1,46 @@
+{
+    "name": "boxingapi/php-sdk",
+    "description": "Official PHP client for the Boxing API: boxing results, fighter records, world rankings, title fights, fight cards, judges' scorecards and referees.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "boxing",
+        "boxing api",
+        "boxing data",
+        "boxing results",
+        "boxing rankings",
+        "fighter records",
+        "fight cards",
+        "judges scorecards",
+        "title fights",
+        "olympic boxing",
+        "sports data",
+        "sports api",
+        "sdk"
+    ],
+    "homepage": "https://boxingapi.net",
+    "support": {
+        "docs": "https://boxingapi.net/documentation",
+        "issues": "https://github.com/BoxingAPI/php-sdk/issues",
+        "source": "https://github.com/BoxingAPI/php-sdk"
+    },
+    "authors": [
+        {
+            "name": "Boxing API",
+            "homepage": "https://boxingapi.net"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "BoxingApi\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
