@@ -23,7 +23,7 @@ That runs on the free key.
 - [Install](#install)
 - [Quick start](#quick-start)
 - [What the free key opens](#what-the-free-key-opens)
-- [Recipes](#recipes): [fight cards](#upcoming-fight-cards) · [a fighter's record](#a-fighters-record) · [world rankings](#world-rankings) · [who held a title](#who-held-a-title) · [head to head](#head-to-head) · [title fights](#title-fights) · [judges' scorecards](#judges-scorecards) · [how fights end](#how-fights-end) · [unbeaten fighters](#unbeaten-fighters-and-winning-runs) · [the Olympics](#the-olympics) · [odds](#odds-and-upsets) · [keep a copy current](#keep-a-copy-current) · [on a web page](#on-a-web-page)
+- [Recipes](#recipes): [fight cards](#upcoming-fight-cards) · [a fighter's record](#a-fighters-record) · [world rankings](#world-rankings) · [who held a title](#who-held-a-title) · [head to head](#head-to-head) · [title fights](#title-fights) · [judges' scorecards](#judges-scorecards) · [how fights end](#how-fights-end) · [unbeaten fighters](#unbeaten-fighters-and-winning-runs) · [the Olympics](#the-olympics) · [odds](#odds-and-upsets) · [keep a copy current](#keep-a-copy-current) · [keep an answer for a while](#keep-an-answer-for-a-while)
 - [Every endpoint](#every-endpoint)
 - [Paging](#paging)
 - [Errors](#errors)
@@ -52,7 +52,7 @@ composer require boxingapi/php-sdk
 
 PHP 8.1 or newer with curl, which almost every host has. It uses nothing else.
 
-Without Composer, copy the `src` folder to your site and `require 'src/autoload.php';`.
+Without Composer, copy the `src` folder to your project and `require 'src/autoload.php';`.
 
 ## Quick start
 
@@ -245,9 +245,9 @@ foreach ($changes->pages() as $page) {
 
 The time to ask from next is on the last page only, and `null` on the others. A busy day holds thousands of changes, a hundred a page, so ask often.
 
-### On a web page
+### Keep an answer for a while
 
-Ask once, keep the answer for a while, and show every visitor the same copy. Your key stays on the server, and a page with many visitors costs one call an hour:
+Ask once and keep the answer, so a page of your own costs one call an hour, however often you open it:
 
 ```php
 $file = __DIR__ . '/rankings.json';
@@ -263,7 +263,7 @@ foreach ($table['entries'] as $row) {
 echo "</ol>\n";
 ```
 
-The free key opens the current rankings, so a club site or a blog can run on it.
+The free key opens the current rankings.
 
 ## Every endpoint
 
@@ -477,7 +477,7 @@ Any path can also be asked for directly: `$boxing->get('/v1/fighters/{id}/bouts'
 
 **Does it have amateur and Olympic boxing?** Yes, through `$boxing->events` and with `kind: 'amateur'` or `kind: 'olympic'`.
 
-**Does it work in WordPress and Laravel?** Yes. It is plain PHP with no other packages, so it fits any site. Keep the answers for a while, as [on a web page](#on-a-web-page) shows.
+**Does it work in Laravel and Symfony?** Yes. It is plain PHP with no other packages, so it fits any project.
 
 **Is there a Python or JavaScript version?** Yes: [Python](https://github.com/BoxingAPI/python-sdk) and [JavaScript](https://github.com/BoxingAPI/javascript-sdk).
 
